@@ -21,7 +21,7 @@
 dxxjudges/noldoj-cli-skill
 ```
 
-手动安装：把本仓库内容复制到客户端的技能目录，例如 TRAE 的 `.trae/skills/noldoj-cli/`，保持 `SKILL.md` 在目录根部。
+手动安装：把本仓库内容复制到客户端的技能目录，例如 TRAE 的 `.trae/skills/noldoj-cli/`，保持 `SKILL.md` 在目录根部。也可以从 [Releases](https://github.com/dxxjudges/noldoj-cli-skill/releases) 下载打包好的 zip，解压后把整个 `noldoj-cli-skill/` 目录放进技能目录。
 
 ## 技能覆盖的内容
 
